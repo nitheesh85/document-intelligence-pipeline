@@ -1,0 +1,11 @@
+INVOICE
+From: Kerala Office Mart
+Invoice Number: KOM/2026/0319
+Invoice Date: 2026-03-19
+
+Description          Qty    Unit Price    Amount
+Printer paper (A4)    40     Rs. 280.00    Rs. 11200.00
+
+Subtotal: Rs. 11200.00
+GST (18%): Rs. 2016.00
+Amount Due: Rs. 13216.00

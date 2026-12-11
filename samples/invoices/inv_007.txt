@@ -1,0 +1,6 @@
+l N V O I C E
+Medline Pharma Distributors
+lnvoice N0 : MP-20-0099
+Dt: 04/05/2026
+Qty 12 Paracetamol 500mg      45.00     540.00
+Total 540.00

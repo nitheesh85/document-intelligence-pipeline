@@ -1,0 +1,11 @@
+Delta Hardware Ltd
+Invoice No: DH-5521
+Date: 2026-02-11
+
+Description      Qty   Unit Price   Amount
+Router units       5    3200.00     16000.00
+
+Subtotal: 16000.00
+GST (18%): 2880.00
+Total: 19880.00
+Currency: INR

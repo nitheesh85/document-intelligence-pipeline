@@ -1,0 +1,18 @@
+ACME Supplies Pvt Ltd
+12 Industrial Road, Kochi
+GSTIN: 32ABCDE1234F1Z5
+
+INVOICE
+Invoice No: INV-2026-0142
+Invoice Date: 2026-03-05
+Bill To: Northwind Systems
+
+Description                 Qty    Unit Price     Amount
+Office chairs                10     4500.00        45000.00
+Standing desks                4    12000.00        48000.00
+Cable management kits        20      250.00         5000.00
+
+Subtotal: 98000.00
+GST (18%): 17640.00
+Total: 115640.00
+Currency: INR

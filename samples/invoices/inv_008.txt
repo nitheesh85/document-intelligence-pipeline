@@ -1,0 +1,12 @@
+Nordlicht Software GmbH
+Rechnung / Invoice
+Invoice No.: 2026-INV-0457
+Date: March 12, 2026
+
+Description               Qty   Unit price   Amount
+Annual license             2    1,200.00     2,400.00
+Onboarding workshop        1      600.00       600.00
+
+Subtotal: €3,000.00
+VAT (19%): €570.00
+Total: €3,570.00

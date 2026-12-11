@@ -1,0 +1,12 @@
+Sree Lakshmi Traders
+Tax Invoice Number: TI-77/2026
+Date of issue: 5 March 2026
+
+Description              Qty   Price        Amount
+Steel rods (12mm)         50   1,850.00     92,500.00
+Cement bags               80     410.00     32,800.00
+
+Sub Total   ₹1,25,300.00
+CGST 9%     ₹11,277.00
+SGST 9%     ₹11,277.00
+Grand Total ₹1,47,854.00

@@ -1,0 +1,13 @@
+Brightline Cloud Services LLC
+Invoice #: 8841
+Date: 17/03/2026
+Bill To: Northwind Systems
+
+Item                    Qty   Rate      Total
+Compute hours            200   0.12      24.00
+Storage (GB-month)       500   0.02      10.00
+Support plan               1   50.00     50.00
+
+Subtotal: $84.00
+Tax: $0.00
+Total Due: $84.00

@@ -1,0 +1,10 @@
+Orion Electricals Pvt Ltd
+Date: 2026-01-20
+
+Description        Qty   Unit Price   Amount
+LED panels          10    500.00      5000.00
+
+Subtotal: 5000.00
+GST (18%): 900.00
+Total: 5900.00
+Currency: INR

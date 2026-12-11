@@ -1,0 +1,10 @@
+{
+  "inv_001.txt": {"expected_status": "auto_approved", "fields": {"invoice_number": "INV-2026-0142", "invoice_date": "2026-03-05", "vendor": "ACME Supplies Pvt Ltd", "currency": "INR", "subtotal": "98000.00", "tax": "17640.00", "total": "115640.00"}},
+  "inv_002.txt": {"expected_status": "auto_approved", "fields": {"invoice_number": "8841", "invoice_date": "2026-03-17", "vendor": "Brightline Cloud Services LLC", "currency": "USD", "subtotal": "84.00", "tax": "0.00", "total": "84.00"}},
+  "inv_003.txt": {"expected_status": "auto_approved", "fields": {"invoice_number": "TI-77/2026", "invoice_date": "2026-03-05", "vendor": "Sree Lakshmi Traders", "currency": "INR", "subtotal": "125300.00", "tax": "22554.00", "total": "147854.00"}},
+  "inv_004.txt": {"expected_status": "needs_review", "why": "total does not equal subtotal plus tax", "fields": {"invoice_number": "DH-5521", "invoice_date": "2026-02-11", "vendor": "Delta Hardware Ltd", "currency": "INR", "subtotal": "16000.00", "tax": "2880.00", "total": "19880.00"}},
+  "inv_005.txt": {"expected_status": "needs_review", "why": "invoice number is missing", "fields": {"invoice_number": null, "invoice_date": "2026-01-20", "vendor": "Orion Electricals Pvt Ltd", "currency": "INR", "subtotal": "5000.00", "tax": "900.00", "total": "5900.00"}},
+  "inv_006.txt": {"expected_status": "auto_approved", "fields": {"invoice_number": "KOM/2026/0319", "invoice_date": "2026-03-19", "vendor": "Kerala Office Mart", "currency": "INR", "subtotal": "11200.00", "tax": "2016.00", "total": "13216.00"}},
+  "inv_007.txt": {"expected_status": "needs_review", "why": "noisy scan: no readable invoice number, ambiguous date", "fields": {"invoice_number": "MP-20-0099", "invoice_date": "2026-05-04", "vendor": "Medline Pharma Distributors", "currency": null, "subtotal": null, "tax": null, "total": "540.00"}},
+  "inv_008.txt": {"expected_status": "auto_approved", "fields": {"invoice_number": "2026-INV-0457", "invoice_date": "2026-03-12", "vendor": "Nordlicht Software GmbH", "currency": "EUR", "subtotal": "3000.00", "tax": "570.00", "total": "3570.00"}}
+}
